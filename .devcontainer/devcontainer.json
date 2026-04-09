@@ -1,0 +1,1 @@
+{\n  "name": "My Development Container",\n  "dockerFile": "Dockerfile",\n  "settings": {\n    "terminal.integrated.shell.linux": "/bin/bash"\n  },\n  "extensions": [\n    "ms-vscode.vscode-typescript-tslint-plugin",\n    "dbaeumer.vscode-eslint"\n  ],\n  "postCreateCommand": "npm install",\n  "remoteUser": "vscode"\n}
